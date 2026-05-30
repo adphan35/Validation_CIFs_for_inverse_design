@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ga7Te7S6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.51875266
+_cell_length_b   7.21662783
+_cell_length_c   10.30329952
+_cell_angle_alpha   90.00133931
+_cell_angle_beta   90.08284251
+_cell_angle_gamma   89.99327860
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ga7Te7S6
+_chemical_formula_sum   'Ga7 Te7 S6'
+_cell_volume   559.05685296
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  -0.02682191  0.23350202  0.41667531  1
+  Ga  Ga1  1  0.49233049  0.71802822  0.91226527  1
+  Ga  Ga2  1  0.49244907  0.28191738  0.91225505  1
+  Ga  Ga3  1  0.77783403  0.50009442  0.67040494  1
+  Ga  Ga4  1  0.31128835  0.00000157  0.15443825  1
+  Ga  Ga5  1  0.21523543  0.49999862  0.66264195  1
+  Ga  Ga6  1  -0.02660373  0.76687375  0.41678228  1
+  Te  Te7  1  0.24598223  0.00020876  0.40246546  1
+  Te  Te8  1  0.76873191  -0.00063014  0.09719103  1
+  Te  Te9  1  0.70360757  0.00011022  0.41009371  1
+  Te  Te10  1  0.08395391  -0.00019378  -0.03706205  1
+  Te  Te11  1  0.49966036  0.50020205  0.51411878  1
+  Te  Te12  1  -0.00955211  0.50030746  0.25063689  1
+  Te  Te13  1  0.50366642  -0.00002653  0.75132821  1
+  S  S14  1  -0.00489429  0.26586758  0.64219505  1
+  S  S15  1  0.49503087  0.73883720  0.13574462  1
+  S  S16  1  0.49540399  0.26072760  0.13572251  1
+  S  S17  1  0.72827397  0.49999836  0.89129703  1
+  S  S18  1  0.25932251  0.49998063  0.88503563  1
+  S  S19  1  -0.00489907  0.73419461  0.64221010  1
